@@ -129,12 +129,8 @@ export default function App() {
       >
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center">
-            <img
-              src="/logo.png"
-              alt="Suitmedia Logo"
-              className="h-10 w-auto object-contain"
-            />
+          <a href="/" className="text-white font-bold text-2xl tracking-tight flex items-center gap-1">
+            suit<span className="font-light">media</span>
           </a>
 
           {/* Navigation Menu */}
